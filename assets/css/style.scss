@@ -1,0 +1,26 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+// Pine & Plum overrides for the Cayman theme.
+:root {
+  --resume-header: #233E3D; --resume-green: #356C63;
+  --resume-paper: #F7F6F8; --resume-text: #342E3E;
+  --resume-hover: #704F73; --resume-muted: #62596D; --resume-border: #D7D0DC;
+}
+body { background: var(--resume-paper); color: var(--resume-text); }
+.page-header {
+  background-color: var(--resume-header);
+  background-image: linear-gradient(120deg, var(--resume-header), var(--resume-green));
+}
+.project-tagline { opacity: 1; }
+.main-content h1, .main-content h2, .main-content h3,
+.main-content h4, .main-content h5, .main-content h6,
+.main-content a { color: var(--resume-green); }
+.main-content a:hover { color: var(--resume-hover); }
+a:focus-visible {
+  outline: 3px solid var(--resume-hover); outline-offset: 4px;
+}
+.site-footer { border-color: var(--resume-border); }
+.site-footer-credits { color: var(--resume-muted); }
